@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: oklch(0.985 0.002 247.858);
+  --color-foreground: oklch(0.145 0.017 247.858);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.145 0.017 247.858);
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: oklch(0.145 0.017 247.858);
+  --color-primary: oklch(0.527 0.154 155.051);
+  --color-primary-foreground: oklch(0.982 0.019 155.826);
+  --color-secondary: oklch(0.956 0.024 247.858);
+  --color-secondary-foreground: oklch(0.193 0.026 247.858);
+  --color-muted: oklch(0.956 0.024 247.858);
+  --color-muted-foreground: oklch(0.556 0.022 247.858);
+  --color-accent: oklch(0.956 0.024 247.858);
+  --color-accent-foreground: oklch(0.193 0.026 247.858);
+  --color-destructive: oklch(0.577 0.245 27.325);
+  --color-destructive-foreground: oklch(0.982 0.019 155.826);
+  --color-border: oklch(0.912 0.013 247.858);
+  --color-input: oklch(0.912 0.013 247.858);
+  --color-ring: oklch(0.527 0.154 155.051);
+  
+  /* Energy rating colors */
+  --color-energy-a: oklch(0.723 0.219 142.136);
+  --color-energy-b: oklch(0.768 0.188 117.102);
+  --color-energy-c: oklch(0.795 0.184 96.677);
+  --color-energy-d: oklch(0.852 0.199 91.936);
+  --color-energy-e: oklch(0.778 0.17 62.175);
+  --color-energy-f: oklch(0.704 0.191 41.116);
+  --color-energy-g: oklch(0.637 0.237 25.331);
+  
+  /* Chart colors */
+  --color-chart-1: oklch(0.527 0.154 155.051);
+  --color-chart-2: oklch(0.723 0.219 142.136);
+  --color-chart-3: oklch(0.768 0.188 117.102);
+  --color-chart-4: oklch(0.795 0.184 96.677);
+  --color-chart-5: oklch(0.852 0.199 91.936);
+  
+  --radius: 0.625rem;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
